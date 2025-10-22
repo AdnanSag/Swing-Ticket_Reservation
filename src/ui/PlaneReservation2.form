@@ -1,0 +1,1501 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="ui.PlaneReservation2">
+  <grid id="27dc6" binding="container" layout-manager="GridLayoutManager" row-count="6" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="5" left="5" bottom="5" right="5"/>
+    <constraints>
+      <xy x="20" y="20" width="1100" height="822"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <grid id="ee975" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties/>
+        <border type="none" title="Sınıf Bilgileri">
+          <font size="9"/>
+          <title-color color="-5855318"/>
+        </border>
+        <children>
+          <component id="460d7" class="javax.swing.JLabel" binding="lbl_business_price">
+            <constraints/>
+            <properties>
+              <foreground color="-4684277"/>
+              <text value="Business Class (1-18): 2500 TL"/>
+            </properties>
+          </component>
+          <hspacer id="ccbd3">
+            <constraints/>
+          </hspacer>
+          <hspacer id="41414">
+            <constraints/>
+          </hspacer>
+          <component id="39db4" class="javax.swing.JLabel" binding="lbl_premium_price">
+            <constraints/>
+            <properties>
+              <foreground color="-14774017"/>
+              <text value="Premium Class (19-42): 1800 TL"/>
+            </properties>
+          </component>
+          <hspacer id="4e5cc">
+            <constraints/>
+          </hspacer>
+          <hspacer id="1286f">
+            <constraints/>
+          </hspacer>
+          <component id="fde9a" class="javax.swing.JLabel" binding="lbl_eco_price">
+            <constraints/>
+            <properties>
+              <horizontalAlignment value="2"/>
+              <text value="Economy Class(43-90): 1250TL"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <component id="307e9" class="javax.swing.JLabel" binding="lbl_clock">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font size="20" style="1"/>
+          <text value="26:00"/>
+        </properties>
+      </component>
+      <component id="b6ef" class="javax.swing.JLabel" binding="lbl_price">
+        <constraints>
+          <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font size="20" style="1"/>
+          <text value="140TL"/>
+        </properties>
+      </component>
+      <component id="df268" class="javax.swing.JLabel" binding="lbl_destination">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font size="16"/>
+          <foreground color="-9802898"/>
+          <text value="Eskişehir Havalimanı &gt; Antalya Havalimanı"/>
+        </properties>
+      </component>
+      <component id="29599" class="javax.swing.JLabel" binding="lbl_date">
+        <constraints>
+          <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Sefer 12.07.2025 tarihinde yapılacaktır"/>
+        </properties>
+      </component>
+      <scrollpane id="b793f" binding="scrl_pane">
+        <constraints>
+          <grid row="3" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false">
+            <preferred-size width="-1" height="550"/>
+          </grid>
+        </constraints>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <grid id="513c4" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+            <constraints/>
+            <properties/>
+            <border type="none" title="Oturma Düzeni">
+              <font size="9"/>
+              <title-color color="-9802898"/>
+            </border>
+            <children>
+              <grid id="7bb6" layout-manager="GridLayoutManager" row-count="19" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="0" left="0" bottom="0" right="0"/>
+                <constraints/>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="e618a" class="javax.swing.JButton" binding="btn_2">
+                    <constraints>
+                      <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="2"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <component id="f0da3" class="javax.swing.JButton" binding="btn_14">
+                    <constraints>
+                      <grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <font size="10"/>
+                      <text value="14"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <vspacer id="d8e05">
+                    <constraints>
+                      <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="20"/>
+                      </grid>
+                    </constraints>
+                  </vspacer>
+                  <component id="eafaa" class="javax.swing.JButton" binding="btn_26">
+                    <constraints>
+                      <grid row="6" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="26"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <vspacer id="7ac73">
+                    <constraints>
+                      <grid row="18" column="1" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="5"/>
+                      </grid>
+                    </constraints>
+                  </vspacer>
+                  <component id="2e13f" class="javax.swing.JButton" binding="btn_38">
+                    <constraints>
+                      <grid row="8" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="38"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <component id="e3326" class="javax.swing.JButton" binding="btn_1">
+                    <constraints>
+                      <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="1"/>
+                    </properties>
+                  </component>
+                  <component id="a008d" class="javax.swing.JButton" binding="btn_13">
+                    <constraints>
+                      <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <font size="10"/>
+                      <text value="13"/>
+                    </properties>
+                  </component>
+                  <component id="74c2b" class="javax.swing.JButton" binding="btn_37">
+                    <constraints>
+                      <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="37"/>
+                    </properties>
+                  </component>
+                  <component id="7bc90" class="javax.swing.JButton" binding="btn_25">
+                    <constraints>
+                      <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="25"/>
+                    </properties>
+                  </component>
+                  <component id="25e1a" class="javax.swing.JButton" binding="btn_7">
+                    <constraints>
+                      <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="7"/>
+                    </properties>
+                  </component>
+                  <component id="2d621" class="javax.swing.JButton" binding="btn_8">
+                    <constraints>
+                      <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="8"/>
+                    </properties>
+                  </component>
+                  <component id="179af" class="javax.swing.JButton" binding="btn_19">
+                    <constraints>
+                      <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="19"/>
+                    </properties>
+                  </component>
+                  <component id="d8586" class="javax.swing.JButton" binding="btn_20">
+                    <constraints>
+                      <grid row="5" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="20"/>
+                    </properties>
+                  </component>
+                  <component id="ba102" class="javax.swing.JButton" binding="btn_31">
+                    <constraints>
+                      <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="31"/>
+                    </properties>
+                  </component>
+                  <component id="3224a" class="javax.swing.JButton" binding="btn_32">
+                    <constraints>
+                      <grid row="7" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="32"/>
+                    </properties>
+                  </component>
+                  <component id="ca953" class="javax.swing.JButton" binding="btn_43">
+                    <constraints>
+                      <grid row="10" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="43"/>
+                    </properties>
+                  </component>
+                  <component id="46bc2" class="javax.swing.JButton" binding="btn_44">
+                    <constraints>
+                      <grid row="10" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="44"/>
+                    </properties>
+                  </component>
+                  <vspacer id="5f7ff">
+                    <constraints>
+                      <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="15"/>
+                      </grid>
+                    </constraints>
+                  </vspacer>
+                  <vspacer id="a1ad4">
+                    <constraints>
+                      <grid row="9" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="15"/>
+                      </grid>
+                    </constraints>
+                  </vspacer>
+                  <component id="16501" class="javax.swing.JButton" binding="btn_49">
+                    <constraints>
+                      <grid row="11" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="49"/>
+                    </properties>
+                  </component>
+                  <component id="191fb" class="javax.swing.JButton" binding="btn_50">
+                    <constraints>
+                      <grid row="11" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="50"/>
+                    </properties>
+                  </component>
+                  <component id="ea3d4" class="javax.swing.JButton" binding="btn_55">
+                    <constraints>
+                      <grid row="12" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="55"/>
+                    </properties>
+                  </component>
+                  <component id="1237f" class="javax.swing.JButton" binding="btn_56">
+                    <constraints>
+                      <grid row="12" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="56"/>
+                    </properties>
+                  </component>
+                  <component id="3dd2e" class="javax.swing.JButton" binding="btn_61">
+                    <constraints>
+                      <grid row="13" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="61"/>
+                    </properties>
+                  </component>
+                  <component id="b4552" class="javax.swing.JButton" binding="btn_62">
+                    <constraints>
+                      <grid row="13" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="62"/>
+                    </properties>
+                  </component>
+                  <component id="3f3e3" class="javax.swing.JButton" binding="btn_67">
+                    <constraints>
+                      <grid row="14" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="67"/>
+                    </properties>
+                  </component>
+                  <component id="450bd" class="javax.swing.JButton" binding="btn_68">
+                    <constraints>
+                      <grid row="14" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="68"/>
+                    </properties>
+                  </component>
+                  <component id="ef821" class="javax.swing.JButton" binding="btn_79">
+                    <constraints>
+                      <grid row="16" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="79"/>
+                    </properties>
+                  </component>
+                  <component id="327f2" class="javax.swing.JButton" binding="btn_80">
+                    <constraints>
+                      <grid row="16" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="80"/>
+                    </properties>
+                  </component>
+                  <component id="4d40f" class="javax.swing.JButton" binding="btn_85">
+                    <constraints>
+                      <grid row="17" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="85"/>
+                    </properties>
+                  </component>
+                  <component id="d75d4" class="javax.swing.JButton" binding="btn_86">
+                    <constraints>
+                      <grid row="17" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="86"/>
+                    </properties>
+                  </component>
+                  <component id="f4f0d" class="javax.swing.JButton" binding="btn_73">
+                    <constraints>
+                      <grid row="15" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="73"/>
+                    </properties>
+                  </component>
+                  <component id="f6136" class="javax.swing.JButton" binding="btn_74">
+                    <constraints>
+                      <grid row="15" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="74"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <grid id="d9a2f" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="0" left="0" bottom="0" right="0"/>
+                <constraints/>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <hspacer id="4b987">
+                    <constraints>
+                      <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="1" hsize-policy="0" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="60" height="-1"/>
+                      </grid>
+                    </constraints>
+                  </hspacer>
+                </children>
+              </grid>
+              <grid id="2d1a2" layout-manager="GridLayoutManager" row-count="18" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="0" left="0" bottom="0" right="0"/>
+                <constraints/>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="8683e" class="javax.swing.JButton" binding="btn_3">
+                    <constraints>
+                      <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="3"/>
+                    </properties>
+                  </component>
+                  <component id="d3d69" class="javax.swing.JButton" binding="btn_4">
+                    <constraints>
+                      <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="4"/>
+                    </properties>
+                  </component>
+                  <component id="ff053" class="javax.swing.JButton" binding="btn_10">
+                    <constraints>
+                      <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <font size="10"/>
+                      <text value="10"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <component id="c2837" class="javax.swing.JButton" binding="btn_16">
+                    <constraints>
+                      <grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="16"/>
+                    </properties>
+                  </component>
+                  <component id="a6e73" class="javax.swing.JButton" binding="btn_22">
+                    <constraints>
+                      <grid row="5" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="22"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <component id="5b22f" class="javax.swing.JButton" binding="btn_28">
+                    <constraints>
+                      <grid row="6" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="28"/>
+                    </properties>
+                  </component>
+                  <component id="ec96" class="javax.swing.JButton" binding="btn_34">
+                    <constraints>
+                      <grid row="7" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="34"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <component id="9d604" class="javax.swing.JButton" binding="btn_40">
+                    <constraints>
+                      <grid row="8" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="40"/>
+                    </properties>
+                  </component>
+                  <component id="7aa4e" class="javax.swing.JButton" binding="btn_46">
+                    <constraints>
+                      <grid row="10" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="46"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <vspacer id="4fff7">
+                    <constraints>
+                      <grid row="4" column="1" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="15"/>
+                      </grid>
+                    </constraints>
+                  </vspacer>
+                  <vspacer id="7dd52">
+                    <constraints>
+                      <grid row="9" column="1" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="15"/>
+                      </grid>
+                    </constraints>
+                  </vspacer>
+                  <component id="47bd0" class="javax.swing.JButton" binding="btn_70">
+                    <constraints>
+                      <grid row="14" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="70"/>
+                    </properties>
+                  </component>
+                  <component id="3259e" class="javax.swing.JButton" binding="btn_76">
+                    <constraints>
+                      <grid row="15" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="76"/>
+                    </properties>
+                  </component>
+                  <component id="6eef4" class="javax.swing.JButton" binding="btn_82">
+                    <constraints>
+                      <grid row="16" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="82"/>
+                    </properties>
+                  </component>
+                  <component id="ae81d" class="javax.swing.JButton" binding="btn_88">
+                    <constraints>
+                      <grid row="17" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="88"/>
+                    </properties>
+                  </component>
+                  <component id="4c47c" class="javax.swing.JButton" binding="btn_64">
+                    <constraints>
+                      <grid row="13" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="64"/>
+                    </properties>
+                  </component>
+                  <component id="6c779" class="javax.swing.JButton" binding="btn_58">
+                    <constraints>
+                      <grid row="12" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="58"/>
+                    </properties>
+                  </component>
+                  <component id="f836c" class="javax.swing.JButton" binding="btn_52">
+                    <constraints>
+                      <grid row="11" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="52"/>
+                    </properties>
+                  </component>
+                  <vspacer id="4601b">
+                    <constraints>
+                      <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="20"/>
+                      </grid>
+                    </constraints>
+                  </vspacer>
+                  <component id="eaac1" class="javax.swing.JButton" binding="btn_9">
+                    <constraints>
+                      <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <font size="10"/>
+                      <text value="9"/>
+                    </properties>
+                  </component>
+                  <component id="fd35b" class="javax.swing.JButton" binding="btn_15">
+                    <constraints>
+                      <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="15"/>
+                    </properties>
+                  </component>
+                  <component id="657" class="javax.swing.JButton" binding="btn_21">
+                    <constraints>
+                      <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="21"/>
+                    </properties>
+                  </component>
+                  <component id="93636" class="javax.swing.JButton" binding="btn_27">
+                    <constraints>
+                      <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="27"/>
+                    </properties>
+                  </component>
+                  <component id="26786" class="javax.swing.JButton" binding="btn_33">
+                    <constraints>
+                      <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="33"/>
+                    </properties>
+                  </component>
+                  <component id="7e4d7" class="javax.swing.JButton" binding="btn_39">
+                    <constraints>
+                      <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="39"/>
+                    </properties>
+                  </component>
+                  <component id="7943d" class="javax.swing.JButton" binding="btn_45">
+                    <constraints>
+                      <grid row="10" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="45"/>
+                    </properties>
+                  </component>
+                  <component id="da4ae" class="javax.swing.JButton" binding="btn_51">
+                    <constraints>
+                      <grid row="11" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="51"/>
+                    </properties>
+                  </component>
+                  <component id="e6a1a" class="javax.swing.JButton" binding="btn_57">
+                    <constraints>
+                      <grid row="12" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="57"/>
+                    </properties>
+                  </component>
+                  <component id="d32fe" class="javax.swing.JButton" binding="btn_63">
+                    <constraints>
+                      <grid row="13" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="63"/>
+                    </properties>
+                  </component>
+                  <component id="7a7dc" class="javax.swing.JButton" binding="btn_69">
+                    <constraints>
+                      <grid row="14" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="69"/>
+                    </properties>
+                  </component>
+                  <component id="aee09" class="javax.swing.JButton" binding="btn_81">
+                    <constraints>
+                      <grid row="16" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="81"/>
+                    </properties>
+                  </component>
+                  <component id="e1fcf" class="javax.swing.JButton" binding="btn_87">
+                    <constraints>
+                      <grid row="17" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="87"/>
+                    </properties>
+                  </component>
+                  <component id="a6a21" class="javax.swing.JButton" binding="btn_75">
+                    <constraints>
+                      <grid row="15" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="75"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <grid id="f4c7d" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="0" left="0" bottom="0" right="0"/>
+                <constraints/>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <hspacer id="5551c">
+                    <constraints>
+                      <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="1" hsize-policy="0" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                        <preferred-size width="60" height="-1"/>
+                      </grid>
+                    </constraints>
+                  </hspacer>
+                </children>
+              </grid>
+              <grid id="3aa32" layout-manager="GridLayoutManager" row-count="19" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="0" left="0" bottom="0" right="0"/>
+                <constraints/>
+                <properties/>
+                <border type="none"/>
+                <children>
+                  <component id="7dcc4" class="javax.swing.JButton" binding="btn_5">
+                    <constraints>
+                      <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <font size="10"/>
+                      <text value="5"/>
+                    </properties>
+                  </component>
+                  <component id="e36dc" class="javax.swing.JButton" binding="btn_6">
+                    <constraints>
+                      <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <font size="10"/>
+                      <text value="6"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <component id="2bb57" class="javax.swing.JButton" binding="btn_12">
+                    <constraints>
+                      <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="12"/>
+                    </properties>
+                  </component>
+                  <component id="634f5" class="javax.swing.JButton" binding="btn_11">
+                    <constraints>
+                      <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="11"/>
+                    </properties>
+                  </component>
+                  <component id="7d7e5" class="javax.swing.JButton" binding="btn_17">
+                    <constraints>
+                      <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <font size="10"/>
+                      <text value="17"/>
+                    </properties>
+                  </component>
+                  <component id="5078b" class="javax.swing.JButton" binding="btn_18">
+                    <constraints>
+                      <grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-10496"/>
+                      <font size="10"/>
+                      <text value="18"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <component id="ab795" class="javax.swing.JButton" binding="btn_23">
+                    <constraints>
+                      <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="23"/>
+                    </properties>
+                  </component>
+                  <component id="59b08" class="javax.swing.JButton" binding="btn_24">
+                    <constraints>
+                      <grid row="5" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="24"/>
+                    </properties>
+                  </component>
+                  <component id="66869" class="javax.swing.JButton" binding="btn_29">
+                    <constraints>
+                      <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <enabled value="true"/>
+                      <font size="10"/>
+                      <text value="29"/>
+                    </properties>
+                  </component>
+                  <component id="80635" class="javax.swing.JButton" binding="btn_30">
+                    <constraints>
+                      <grid row="6" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="30"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <component id="d4626" class="javax.swing.JButton" binding="btn_36">
+                    <constraints>
+                      <grid row="7" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="36"/>
+                    </properties>
+                  </component>
+                  <component id="222e7" class="javax.swing.JButton" binding="btn_35">
+                    <constraints>
+                      <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="35"/>
+                    </properties>
+                  </component>
+                  <component id="88101" class="javax.swing.JButton" binding="btn_41">
+                    <constraints>
+                      <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="41"/>
+                    </properties>
+                  </component>
+                  <component id="269d0" class="javax.swing.JButton" binding="btn_42">
+                    <constraints>
+                      <grid row="8" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-7876885"/>
+                      <font size="10"/>
+                      <text value="42"/>
+                      <visible value="true"/>
+                    </properties>
+                  </component>
+                  <component id="5536d" class="javax.swing.JButton" binding="btn_48">
+                    <constraints>
+                      <grid row="10" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="48"/>
+                    </properties>
+                  </component>
+                  <component id="e07a1" class="javax.swing.JButton" binding="btn_47">
+                    <constraints>
+                      <grid row="10" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="47"/>
+                    </properties>
+                  </component>
+                  <component id="f4c1c" class="javax.swing.JButton" binding="btn_71">
+                    <constraints>
+                      <grid row="14" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="71"/>
+                    </properties>
+                  </component>
+                  <component id="44a4" class="javax.swing.JButton" binding="btn_72">
+                    <constraints>
+                      <grid row="14" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="72"/>
+                    </properties>
+                  </component>
+                  <component id="359f8" class="javax.swing.JButton" binding="btn_77">
+                    <constraints>
+                      <grid row="15" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="77"/>
+                    </properties>
+                  </component>
+                  <component id="6b654" class="javax.swing.JButton" binding="btn_78">
+                    <constraints>
+                      <grid row="15" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="78"/>
+                    </properties>
+                  </component>
+                  <component id="762ef" class="javax.swing.JButton" binding="btn_83">
+                    <constraints>
+                      <grid row="16" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="83"/>
+                    </properties>
+                  </component>
+                  <component id="fb715" class="javax.swing.JButton" binding="btn_84">
+                    <constraints>
+                      <grid row="16" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="84"/>
+                    </properties>
+                  </component>
+                  <component id="3c2e8" class="javax.swing.JButton" binding="btn_89">
+                    <constraints>
+                      <grid row="17" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="89"/>
+                    </properties>
+                  </component>
+                  <component id="b20c9" class="javax.swing.JButton" binding="btn_90">
+                    <constraints>
+                      <grid row="17" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="90"/>
+                    </properties>
+                  </component>
+                  <component id="60def" class="javax.swing.JButton" binding="btn_65">
+                    <constraints>
+                      <grid row="13" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="65"/>
+                    </properties>
+                  </component>
+                  <component id="3338a" class="javax.swing.JButton" binding="btn_66">
+                    <constraints>
+                      <grid row="13" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="66"/>
+                    </properties>
+                  </component>
+                  <component id="793cb" class="javax.swing.JButton" binding="btn_59">
+                    <constraints>
+                      <grid row="12" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="59"/>
+                    </properties>
+                  </component>
+                  <component id="37009" class="javax.swing.JButton" binding="btn_60">
+                    <constraints>
+                      <grid row="12" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="60"/>
+                    </properties>
+                  </component>
+                  <component id="e549a" class="javax.swing.JButton" binding="btn_53">
+                    <constraints>
+                      <grid row="11" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="53"/>
+                    </properties>
+                  </component>
+                  <component id="ab900" class="javax.swing.JButton" binding="btn_54">
+                    <constraints>
+                      <grid row="11" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false">
+                        <preferred-size width="45" height="35"/>
+                      </grid>
+                    </constraints>
+                    <properties>
+                      <background color="-524289"/>
+                      <font size="10"/>
+                      <text value="54"/>
+                    </properties>
+                  </component>
+                  <vspacer id="8a93f">
+                    <constraints>
+                      <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="20"/>
+                      </grid>
+                    </constraints>
+                  </vspacer>
+                  <vspacer id="78256">
+                    <constraints>
+                      <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="15"/>
+                      </grid>
+                    </constraints>
+                  </vspacer>
+                  <vspacer id="240f1">
+                    <constraints>
+                      <grid row="9" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                        <preferred-size width="-1" height="15"/>
+                      </grid>
+                    </constraints>
+                  </vspacer>
+                </children>
+              </grid>
+              <vspacer id="d1656">
+                <constraints/>
+              </vspacer>
+            </children>
+          </grid>
+        </children>
+      </scrollpane>
+      <grid id="5e228" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints>
+          <grid row="4" column="0" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="e6667" class="javax.swing.JLabel" binding="lbl_business">
+            <constraints/>
+            <properties>
+              <text value="Business"/>
+            </properties>
+          </component>
+          <component id="be854" class="javax.swing.JButton" binding="btn_business">
+            <constraints/>
+            <properties>
+              <background color="-10496"/>
+              <enabled value="false"/>
+              <preferredSize width="26" height="26"/>
+              <selected value="false"/>
+              <text value=""/>
+              <visible value="true"/>
+            </properties>
+          </component>
+          <hspacer id="40c7f">
+            <constraints/>
+          </hspacer>
+          <component id="c6bfb" class="javax.swing.JLabel" binding="lbl_premium">
+            <constraints/>
+            <properties>
+              <text value="Premium"/>
+            </properties>
+          </component>
+          <component id="ffe77" class="javax.swing.JButton" binding="btn_premium">
+            <constraints/>
+            <properties>
+              <background color="-7876885"/>
+              <enabled value="false"/>
+              <preferredSize width="26" height="26"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <hspacer id="61cac">
+            <constraints/>
+          </hspacer>
+          <component id="bb224" class="javax.swing.JLabel" binding="lbl_eco">
+            <constraints/>
+            <properties>
+              <text value="Economy"/>
+            </properties>
+          </component>
+          <component id="68018" class="javax.swing.JButton" binding="btn_eco">
+            <constraints/>
+            <properties>
+              <background color="-524289"/>
+              <enabled value="false"/>
+              <preferredSize width="26" height="26"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <hspacer id="8ed4c">
+            <constraints/>
+          </hspacer>
+          <component id="d1648" class="javax.swing.JLabel" binding="lbl_selected_seat">
+            <constraints/>
+            <properties>
+              <text value="Seçilen Koltuk"/>
+            </properties>
+          </component>
+          <component id="4b0da" class="javax.swing.JButton" binding="btn_selected_seat">
+            <constraints/>
+            <properties>
+              <background color="-4915285"/>
+              <enabled value="false"/>
+              <opaque value="true"/>
+              <preferredSize width="26" height="26"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <hspacer id="e5abc">
+            <constraints/>
+          </hspacer>
+          <component id="720b2" class="javax.swing.JLabel" binding="lbl_full">
+            <constraints/>
+            <properties>
+              <text value="Dolu"/>
+            </properties>
+          </component>
+          <component id="d5cb" class="javax.swing.JButton" binding="btn_full">
+            <constraints/>
+            <properties>
+              <background color="-46017"/>
+              <enabled value="false"/>
+              <preferredSize width="26" height="26"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <scrollpane id="6f56b">
+            <constraints/>
+            <properties/>
+            <border type="none"/>
+            <children/>
+          </scrollpane>
+        </children>
+      </grid>
+      <grid id="278fd" layout-manager="GridLayoutManager" row-count="2" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="5" left="5" bottom="5" right="5"/>
+        <constraints>
+          <grid row="5" column="0" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="6ced3" class="javax.swing.JLabel" binding="lbl_cancel">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-1769466"/>
+              <text value="⚠ Business ve Premium sınıfı yolcuları için bagaj sınırı 30 kg’dır"/>
+            </properties>
+          </component>
+          <component id="35412" class="javax.swing.JLabel" binding="lbl_sun">
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <foreground color="-1769466"/>
+              <text value="⚠ Ekonomi sınıfı yolcuları için bagaj hakkı 15 kg ile sınırlıdır"/>
+            </properties>
+          </component>
+          <component id="3f3f9" class="javax.swing.JButton" binding="btn_confirm">
+            <constraints>
+              <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-13075652"/>
+              <foreground color="-524289"/>
+              <margin top="5" left="5" bottom="5" right="5"/>
+              <text value="Onayla ve Devam Et"/>
+            </properties>
+          </component>
+          <component id="a82b0" class="javax.swing.JLabel" binding="lbl_empty_seat">
+            <constraints>
+              <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <text value="Boş Koltuk Sayısı:"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>

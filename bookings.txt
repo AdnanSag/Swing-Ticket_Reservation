@@ -1,0 +1,55 @@
+Kerem,TR053,21,-
+Kerem,TR053,20,-
+Kerem,TR003,3,Kadın
+Kerem,TR003,4,Erkek
+Kerem,TR056,20,-
+Kerem,TR003,9,Kadın
+Kerem,TR003,11,Kadın
+Kerem,TR050,21,-
+Kerem,TR050,15,-
+Kerem,TR050,45,-
+Kerem,TR052,44,-
+Kerem,TR052,2,-
+Kerem,TR052,20,-
+Kerem,TR050,39,-
+Kerem,TR050,14,-
+Kerem,TR050,44,-
+Kerem,TR003,8,Erkek
+Kerem,TR003,5,Erkek
+Kerem,TR050,1,-
+Kerem,TR050,18,-
+Kerem,TR050,36,-
+Kerem,TR050,48,-
+Kerem,TR050,37,-
+Kerem,TR050,12,-
+Kerem,TR050,90,-
+Kerem,TR052,18,-
+Kerem,TR052,48,-
+Kerem,TR052,42,-
+Kerem,TR050,19,-
+Kerem,TR050,43,-
+Kerem,TR050,2,-
+Kerem,TR052,19,-
+Kerem,TR052,50,-
+Kerem,TR052,8,-
+Kerem,TR053,46,-
+Kerem,TR053,22,-
+Kerem,TR053,15,-
+Kerem,TR054,4,-
+Kerem,TR054,22,-
+Kerem,TR054,46,-
+Kerem,TR054,20,-
+Kerem,TR054,2,-
+Kerem,TR054,44,-
+enes,TR001,1,Erkek
+enes,TR002,12,Erkek
+Kerem,TR006,3,Kadın
+Adnan SAĞ,TR101,23,Kadın
+Adnan SAĞ,TR101,24,Kadın
+adnan,TR002,26,Erkek
+Adnan SAĞ,TR053,14,-
+Adnan SAĞ,TR053,59,-
+Adnan SAĞ,TR053,56,-
+enes2,TR002,9,Erkek
+enes2,TR002,10,Kadın
+enes2,TR003,13,Erkek
